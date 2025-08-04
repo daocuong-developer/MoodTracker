@@ -1,16 +1,22 @@
-# mood_tracker
+# Mood Tracker App
 
-A new Flutter project.
+A Flutter mobile application that helps users track and log their daily moods with optional notes.
 
-## Getting Started
+## 📱 Features
+- Select mood (happy, sad, angry, etc.)
+- Write daily mood journal entries
+- View mood history
+- Local data storage (offline support)
+- Biometric authentication (Face ID / Fingerprint)
 
-This project is a starting point for a Flutter application.
+## 🛠 Tech Stack
+- Flutter (Dart)
+- Local storage: `shared_preferences`
+- State management: `Provider`
+- Biometric auth: `local_auth`
+- Mood statistics: `charts_flutter`
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Getting Started
+```bash
+flutter pub get
+flutter run
