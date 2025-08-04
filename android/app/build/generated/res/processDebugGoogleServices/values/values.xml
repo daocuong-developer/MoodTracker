@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">169218157210</string>
+    <string name="google_api_key" translatable="false">AIzaSyAYgjbQrsjLZiD8mjxkx3ui7-gRSBHCkvM</string>
+    <string name="google_app_id" translatable="false">1:169218157210:android:91f14493f4e3ca50da4d23</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAYgjbQrsjLZiD8mjxkx3ui7-gRSBHCkvM</string>
+    <string name="google_storage_bucket" translatable="false">mood-tracker-7b6e5.firebasestorage.app</string>
+    <string name="project_id" translatable="false">mood-tracker-7b6e5</string>
+</resources>

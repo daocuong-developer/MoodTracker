@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "169218157210",
+    "project_id": "mood-tracker-7b6e5",
+    "storage_bucket": "mood-tracker-7b6e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169218157210:android:91f14493f4e3ca50da4d23",
+        "android_client_info": {
+          "package_name": "com.example.mood_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYgjbQrsjLZiD8mjxkx3ui7-gRSBHCkvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
